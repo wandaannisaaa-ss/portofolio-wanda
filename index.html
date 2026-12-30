@@ -1,98 +1,143 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Wanda Annisa — Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Archivo:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#E8E7E7;--ink:#191919;--body:#262626;--rust:#5A2414;--rust2:#6E2C1B;--red:#E63935;--white:#fff;--line:#c9c8c8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui;color:var(--body);background:var(--bg)}
-.wrap{max-width:1240px;margin:auto;padding:0 40px}
-.topbar{position:sticky;top:0;z-index:50;background:var(--bg)}
-.topbar-row{display:flex;justify-content:space-between;align-items:center;padding:16px 40px;max-width:1240px;margin:auto;font-weight:700;font-size:14px}
-.topbar nav{display:flex;gap:20px}.topbar a{color:var(--ink);text-decoration:none}
-.h-display{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.045em;line-height:.9;color:var(--ink);text-transform:lowercase}
-.script{font-family:Caveat,cursive;color:var(--red);transform:rotate(-4deg)}
-.cover{padding:26px 0 70px}
-.cover-banner{position:relative;height:430px;background:linear-gradient(100deg,var(--rust),var(--rust2) 55%,#3d170d);overflow:hidden;margin-top:10px}
-.cover-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
-.cover-word{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.cover-word .big{font-size:clamp(70px,13vw,170px);color:#EBEBEB}
-.cover-word .script{font-size:clamp(44px,7vw,86px);margin-top:-46px}
-.cover-sub{text-align:center;margin-top:26px;color:var(--ink)}
-.cover-sub .t{letter-spacing:.22em;font-weight:800;font-size:13px}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:2px solid var(--ink)}
-.kpi{padding:22px;border-right:1px solid var(--line)}.kpi:last-child{border-right:0}
-.kpi b{font-family:Archivo;font-weight:900;font-size:38px;color:var(--ink);letter-spacing:-.03em;display:block}
-.kpi span{font-size:13px;color:#555}
-section{padding:84px 0;position:relative}
-h2.h-display{font-size:clamp(52px,8vw,104px);margin:0 0 28px}
-p{line-height:1.65;font-size:16px}
-.split45{display:grid;grid-template-columns:45fr 45fr;gap:8%;align-items:start}
-.split50{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:start}
-.photo{overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}
-.photo-tall{aspect-ratio:4/5}.photo-wide{aspect-ratio:16/10}
-ul.focus{list-style:none;padding:0;margin:18px 0}
-ul.focus li{padding:7px 0;border-bottom:1px solid var(--line);font-weight:600}
-ul.focus li:before{content:"• ";color:var(--ink);font-weight:900}
-.greet{position:absolute;bottom:28px;left:28px;color:#fff;font-family:Archivo;font-weight:800;font-size:28px;line-height:1.05;text-shadow:0 2px 14px rgba(0,0,0,.55)}
-.ed-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px}
-.ed-grid b{color:var(--ink);font-size:17px}.ed-grid .date{font-weight:700;color:var(--rust2)}
-.edu-photo{margin-top:6px}
-.job{padding:16px 0;border-bottom:1px solid var(--line)}
-.job b{color:var(--ink);font-size:17px}.job .meta{font-size:13px;font-weight:700;color:#666}
-.job p{margin:6px 0 0;font-size:14.5px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 26px}
-.filters button{border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:9px 16px;border-radius:999px;font-weight:700;cursor:pointer;font-family:Inter}
-.filters button.active{background:var(--ink);color:#fff}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--white);border:1px solid var(--line)}
-.thumb{aspect-ratio:9/12;overflow:hidden;background:#ccc}.thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.card-body{padding:18px}
-.badges{display:flex;gap:6px;flex-wrap:wrap}.badge{border:1px solid var(--ink);color:var(--ink);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:999px}
-.card h3{font-family:Archivo;font-weight:800;color:var(--ink);margin:12px 0 6px;font-size:21px;letter-spacing:-.02em}
-.card p{font-size:14px;color:#4a4a4a;margin:0}
-.metrics{display:flex;gap:16px;margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
-.metrics b{font-family:Archivo;color:var(--ink);display:block;font-size:18px}.metrics span{font-size:11px;color:#777;font-weight:600}
-.bar-row{display:grid;grid-template-columns:130px 1fr 56px;gap:12px;align-items:center;font-weight:700;color:var(--ink);margin:14px 0}
-.track{height:10px;background:#d4d3d3}.fill{height:100%;background:var(--ink)}
-.fill.rust{background:var(--rust2)}
-.contact-card{background:var(--white);display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:44px;margin-top:10px}
+:root{--paper:#F5F2EB;--paper2:#EFECE4;--ink:#1E1E1C;--muted:#6E6A63;--black:#141414;--red:#DF4A4A;--line:#d8d3c8;--rust:#5A2414}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui;color:#33322f;background:var(--paper);
+background-image:radial-gradient(rgba(30,30,28,.05) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:1240px;margin:auto;padding:0 44px}
+.serif{font-family:"Cormorant Garamond",serif}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tag{display:inline-block;background:var(--black);color:#fff;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;padding:7px 12px}
+h1,h2{font-family:"Cormorant Garamond",serif;font-weight:600;color:var(--ink);line-height:1.02;margin:0}
+h2{font-size:clamp(38px,5.2vw,64px)}
+p{line-height:1.65;font-size:15.5px}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(245,242,235,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar-row{max-width:1240px;margin:auto;padding:14px 44px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--ink)}
+.topbar nav{display:flex;gap:22px}.topbar a{color:var(--ink);text-decoration:none}
+section{padding:88px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+/* hero */
+.hero{padding:56px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.hero h1{font-size:clamp(54px,8vw,104px)}
+.hero h1 em{font-style:italic;font-weight:500}
+.pipe{color:var(--muted);letter-spacing:.18em;font-size:13px;text-transform:uppercase;font-weight:700;margin:22px 0}
+.hero-photo{height:560px;overflow:hidden;background:#ddd}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(35%) contrast(1.05)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);margin-top:52px}
+.kpi{padding:22px 18px;border-right:1px solid var(--line)}.kpi:last-child{border-right:0}
+.kpi b{font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:700;color:var(--ink);display:block;line-height:1}
+.kpi span{font-size:12.5px;color:var(--muted);font-weight:600}
+/* about */
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.portrait{aspect-ratio:4/5;overflow:hidden;background:#ccc}.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.focus{list-style:none;padding:0;margin:16px 0}
+.focus li{padding:8px 0;border-bottom:1px solid var(--line);font-weight:600;color:var(--ink)}
+.focus li:before{content:"—  "}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;border-top:1px solid var(--line);padding-top:26px}
+.edu b{color:var(--ink)} .edu .yr{color:var(--rust);font-weight:700}
+/* social proof */
+.proof-grid{display:grid;grid-template-columns:1.1fr .95fr .95fr;gap:22px;align-items:start}
+.dash{background:#0d0d0d;color:#fff;padding:22px}
+.dash .eyebrow{color:#9a958c}
+.dash b.big{font-family:"Cormorant Garamond",serif;font-size:52px;display:block;line-height:1;margin:10px 0 2px}
+.dash ul{list-style:none;padding:0;margin:16px 0 0;font-size:13.5px;color:#cfcabf}
+.dash li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #2a2a2a}
+.dash li b{color:#fff}
+.shot{overflow:hidden;background:#ccc}.shot img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:3/4.2}
+.caption{margin-top:14px}
+.caption .h{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--ink);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.caption .s{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+/* platform sections */
+.platform-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+.platform-tabs button{border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:10px 20px;border-radius:999px;font-weight:800;cursor:pointer;font-family:Inter;font-size:14px}
+.platform-tabs button.active{background:var(--ink);color:#fff}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line)}
+.thumb{aspect-ratio:3/4;overflow:hidden;background:#ccc}.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.bar{background:var(--black);color:#fff;text-align:center;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;padding:9px 6px}
+.metrics{display:flex;justify-content:center;gap:20px;padding:13px 10px;border-top:1px solid var(--line)}
+.metrics div{text-align:center}
+.metrics b{color:var(--ink);display:block;font-size:16px;font-family:Archivo}
+.metrics span{font-size:10.5px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.metrics .heart{color:var(--red)}
+.card-body{padding:16px 18px 18px}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--ink);margin:0 0 6px;line-height:1.12}
+.card p{font-size:13.5px;color:#55534e;margin:0;line-height:1.55}
+.rank{display:inline-block;background:var(--rust);color:#fff;font-size:10px;font-weight:800;letter-spacing:.12em;padding:4px 8px;text-transform:uppercase;margin-bottom:10px}
+.platform-note{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+.note{border:1px solid var(--line);background:#fff;padding:26px}
+.note h3{font-family:"Cormorant Garamond",serif;font-size:28px;color:var(--ink);margin:8px 0 10px}
+.note p{color:#55534e;font-size:14.5px;margin:0}
+/* cities */
+.cities{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.city{background:#fff;border:1px solid var(--line);padding:26px}
+.city .n{font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--ink);font-weight:700}
+.city h3{margin:4px 0 8px;color:var(--ink);font-size:17px}
+.city p{margin:0;font-size:14px;color:#55534e}
+/* audience bars */
+.bars{margin-top:8px}
+.bar-row{display:grid;grid-template-columns:150px 1fr 60px;gap:14px;align-items:center;font-weight:700;color:var(--ink);margin:16px 0}
+.track{height:10px;background:#ddd8cc}.fill{height:100%;background:var(--ink)}.fill.rust{background:var(--rust)}
+/* skills / tools */
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tool{background:#fff;border:1px solid var(--line);padding:24px;text-align:center}
+.tool .ic{width:64px;height:64px;border-radius:50%;background:var(--paper);display:grid;place-items:center;margin:0 auto 14px;font-size:26px;color:var(--ink)}
+.tool b{color:var(--ink);display:block}
+.tool p{font-size:13px;color:#66635d;margin:6px 0 0}
+/* contact */
+.contact-card{background:#fff;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:46px}
 .citem{display:flex;gap:16px;align-items:flex-start}
-.icon{width:52px;height:52px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:22px;flex:0 0 auto}
-.citem b{color:var(--ink);display:block}.citem span{color:#555;word-break:break-word}
-footer{padding:30px 40px;display:flex;justify-content:space-between;max-width:1240px;margin:auto;color:#555;font-size:13px}
-dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dialog::backdrop{background:rgba(20,15,12,.7)}dialog img{max-height:84vh}
-@media(max-width:900px){.wrap{padding:0 20px}.topbar-row{padding:14px 20px}.topbar nav{display:none}.split45,.split50,.ed-grid,.contact-card{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:1fr 1fr}.cover-banner{height:320px}}
-@media(max-width:540px){.cards,.kpis{grid-template-columns:1fr}.bar-row{grid-template-columns:100px 1fr 50px}}
+.icon{width:52px;height:52px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:21px;flex:0 0 auto}
+.citem b{color:var(--ink);display:block}.citem span{color:#5c5a55;word-break:break-word}
+footer{border-top:1px solid var(--line);padding:28px 44px;max-width:1240px;margin:auto;display:flex;justify-content:space-between;color:var(--muted);font-size:13px;font-weight:600}
+.thanks{text-align:center;padding:70px 0 90px}
+.thanks h2{font-size:clamp(52px,9vw,110px)}
+dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dialog::backdrop{background:rgba(20,18,15,.72)}dialog img{max-height:84vh}
+.hidden{display:none!important}
+@media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}.proof-grid,.hero-grid,.about-grid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.cities,.tools{grid-template-columns:1fr 1fr}.hero-photo{height:380px}}
+@media(max-width:600px){.wrap{padding:0 20px}.topbar-row{padding:14px 20px}.topbar nav{display:none}.cards,.cities,.tools,.platform-note,.contact-card,.edu{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}.bar-row{grid-template-columns:110px 1fr 52px}section{padding:60px 0}}
 </style></head>
 <body>
 
 <header class="topbar"><div class="topbar-row">
-<div><a href="#top">Creative Content | Social Media Strategy</a></div>
-<nav><a href="#introduction">introduction</a><a href="#work">work experience</a><a href="#projects">projects</a><a href="#contact">Contact me</a></nav>
+<div class="eyebrow" style="color:var(--ink)">Wanda Annisa · Portfolio</div>
+<nav><a href="#about">About Me</a><a href="#instagram">Instagram</a><a href="#tiktok">TikTok</a><a href="#data">Data</a><a href="#contact">Contact me</a></nav>
 <div>Dec, 2026 →</div></div></header>
 
-<main class="wrap" id="top">
+<main class="wrap">
 
-<div class="cover">
-<div class="cover-banner">
-<img src="assets/tour-2-bulan.jpg" alt="PosyanCing tour team">
-<div class="cover-word"><div class="big h-display">portfolio</div><div class="script">Wanda Annisa</div></div>
-</div>
-<div class="cover-sub"><div class="t">SOCIAL MEDIA &amp; CONTENT CREATOR PORTFOLIO</div><div style="margin-top:8px;font-weight:600">@wandaannisas</div></div>
-<div class="kpis">
-<div class="kpi"><b>1,22M+</b><span>Views Instagram dalam 90 hari — 73,1% dari non-followers</span></div>
-<div class="kpi"><b>92,1%</b><span>Interaksi organik (24 Sep – 14 Des 2026)</span></div>
-<div class="kpi"><b>140K</b><span>Views satu konten viral — 6.322 likes · ~6K shares</span></div>
-<div class="kpi"><b>+7,1%</b><span>Pertumbuhan followers menjadi 12.435 (net +810)</span></div>
-</div>
-</div>
-
-<section id="introduction">
-<div class="split45">
+<!-- HERO -->
+<div class="hero">
+<div class="hero-grid">
 <div>
-<h2 class="h-display">introduction</h2>
+<div class="tag">Content Creator</div>
+<h1 style="margin-top:20px">Wanda<br><em>Annisa</em></h1>
+<div class="pipe">Social Media | Content Creator | Pet Care</div>
+<p style="max-width:520px">Saya adalah creative &amp; detail-oriented professional di bidang social media content creation, digital marketing, dan promotional campaign — dengan spesialisasi konten pet care untuk <strong style="color:var(--ink)">PosyanCing by Holycat Labs</strong>, roadshow posyandu kucing &amp; vaksin rabies gratis keliling Indonesia.</p>
+<p style="margin-top:18px"><a href="#instagram" style="color:var(--ink);font-weight:800">Lihat konten terbaik ↓</a> &nbsp;·&nbsp; <span style="color:var(--muted);font-weight:600">@wandaannisas</span></p>
+</div>
+<div class="hero-photo"><img src="assets/gen-alpha-ig.jpg" alt="Wanda at PosyanCing event"></div>
+</div>
+<div class="kpis">
+<div class="kpi"><b>1,22M+</b><span>Views Instagram — 90 hari</span></div>
+<div class="kpi"><b>92,1%</b><span>Interaksi organik</span></div>
+<div class="kpi"><b>140K</b><span>Views konten viral tertinggi</span></div>
+<div class="kpi"><b>+7,1%</b><span>Followers growth — 12.435</span></div>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="sec-head"><div><div class="eyebrow">About Me</div><h2 style="margin-top:10px">Hello, I'm<br>Wanda Annisa</h2></div><span class="tag">Content Creator</span></div>
+<div class="about-grid">
+<div class="portrait"><img src="assets/tour-2-bulan.jpg" alt="Wanda with PosyanCing team"></div>
+<div>
 <p>I am a creative and detail-oriented professional with experience in social media content creation, digital marketing, customer engagement, and promotional campaign development.</p>
-<p>Saat ini saya fokus pada konten pet care di <strong>Holycat Labs</strong> — memproduksi 60+ video pendek per bulan untuk brand PosyanCing, roadshow posyandu kucing &amp; vaksin rabies gratis keliling Indonesia.</p>
+<p>Saat ini saya memproduksi <strong style="color:var(--ink)">60+ video pendek per bulan</strong> untuk brand pet care Holycat Labs, mendorong 14,1 rb kunjungan profil dan 1.931 klik tautan bio dalam 3 bulan (konversi 13,7%).</p>
 <p><strong style="color:var(--ink)">My Focus:</strong></p>
 <ul class="focus">
 <li>Social Media Management</li>
@@ -104,159 +149,146 @@ dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dial
 <li>Social Media Performance Analysis</li>
 </ul>
 </div>
-<div class="photo photo-tall" style="position:relative">
-<img src="assets/gen-alpha-ig.jpg" alt="PosyanCing event moment">
-<div class="greet">Hello, I'm<br>Wanda<br>Annisa</div>
 </div>
+<div class="edu">
+<div><div class="eyebrow" style="margin-bottom:8px">Education</div><b>Universitas Muhammadiyah Bandung</b> <span class="yr">(2020 – 2024)</span><p>Bachelor's Degree in Public Administration — GPA 3.61/4.00. Fokus: organizational management, communication, research.</p></div>
+<div><div class="eyebrow" style="margin-bottom:8px">&nbsp;</div><b>SMK Negeri 14 Bandung</b> <span class="yr">(2018 – 2020)</span><p>Multimedia — fondasi graphic design, video editing, dan visual communication.</p></div>
 </div>
 </section>
 
+<!-- SOCIAL PROOF -->
 <section>
-<h2 class="h-display">my education</h2>
-<div class="ed-grid">
-<div><b>Universitas Muhammadiyah Bandung</b> <span class="date">(2020 – 2024)</span>
-<p>Bachelor's Degree in Public Administration — GPA: 3.61 / 4.00. Focus on public administration, organizational management, communication, research, and administrative processes.</p></div>
-<div><b>SMK Negeri 14 Bandung</b> <span class="date">(2018–2020)</span>
-<p>Vocational High School – Multimedia. Developed foundational skills in graphic design, video editing, multimedia production, visual communication, and creative content development.</p></div>
-</div>
-<div class="photo edu-photo photo-wide"><img src="assets/meme-kelas.jpg" alt="Education journey"></div>
-</section>
-
-<section>
-<div class="split50">
-<div class="photo photo-tall"><img src="assets/registrasi.jpg" alt="Event registration moment"></div>
-<div>
-<h2 class="h-display">personal<br>skills</h2>
-<p>Creative and detail-oriented individual with an interest in digital marketing, social media management, and content development.</p>
-<div class="job"><b>• Content Planning</b><p>Developing creative content ideas, preparing content calendars, and creating strategic content plans.</p></div>
-<div class="job"><b>• Content Creation</b><p>End-to-end production: concept, hook, copywriting, shooting, and editing for IG feed, Reels &amp; TikTok.</p></div>
-<div class="job"><b>• Video Editing &amp; Photography</b><p>Short-form editing yang cepat dan terukur — 60+ video per bulan untuk brand pet care.</p></div>
-<div class="job"><b>• Social Media Management</b><p>Monitoring performa, membaca insight audiens, dan mengoptimalkan konten berikutnya dari data.</p></div>
-</div>
-</div>
-</section>
-
-<section id="work">
-<div class="split45">
-<div>
-<h2 class="h-display">work<br>experience</h2>
-<div class="job"><b>Video Editor &amp; Content Creator</b> <span class="meta">· Holycat Labs (PosyanCing)</span>
-<p>Video editor dan content creator yang memproduksi 60+ video pendek per bulan untuk brand pet care Holycat Labs — mendorong 14,1 rb kunjungan profil dan 1.931 klik tautan bio dalam 3 bulan (konversi 13,7%).</p></div>
-<div class="job"><b>Purchasing &amp; Procurement</b>
-<p>Pengelolaan pembelian dan pengadaan kebutuhan operasional secara terencana dan tepat waktu.</p></div>
-<div class="job"><b>Admin Quality Control → Digital Sales Support Officer</b>
-<p>Quality control administrasi yang berkembang menjadi dukungan penjualan digital.</p></div>
-<div class="job"><b>Telesales B2B → Admin B2B</b>
-<p>Closing rate rata-rata 35%+ dan repeat order hingga 50%.</p></div>
-</div>
-<div>
-<div class="photo photo-wide" style="margin-bottom:18px"><img src="assets/gratis-konsultasi.jpg" alt="PosyanCing event"></div>
-<div class="photo photo-wide"><img src="assets/nengok.jpg" alt="Event crowd moment"></div>
-</div>
-</div>
-</section>
-
-<section id="projects">
-<div class="split50" style="align-items:center">
-<h2 class="h-display">project<br>overview</h2>
-<div class="photo photo-wide"><img src="assets/tour-2-bulan.jpg" alt="Posyancing tour"></div>
-</div>
-<div class="split50" style="margin-top:34px">
-<p>Posyancing is a cat healthcare initiative by Holycat Labs that provides accessible health services and educational experiences for cat owners through community-based events — a mobile cat posyandu &amp; free rabies vaccination roadshow across Indonesian cities.</p>
-<div>
-<p style="margin-top:0"><strong style="color:var(--ink)">My Responsibilities:</strong></p>
-<ul class="focus" style="margin-top:6px">
-<li>Developing content ideas and social media concepts</li>
-<li>Creating promotional and educational content</li>
-<li>Producing short-form videos for Instagram &amp; TikTok</li>
-<li>Writing hooks &amp; captions for multi-city campaigns</li>
-<li>Collaborating with local petshop partners per city</li>
-<li>Monitoring performance &amp; reporting results</li>
+<div class="sec-head"><div><div class="eyebrow">Social Media | Instagram</div><h2 style="margin-top:10px">Social proof,<br>terukur.</h2></div><span class="tag">Content Creator</span></div>
+<div class="proof-grid">
+<div class="dash">
+<div class="eyebrow">@posyancingholycatlabs</div>
+<b class="big">1.224.039</b>
+<div style="color:#9a958c;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700">Tayangan — 90 hari</div>
+<ul>
+<li><span>Pemirsa (reach)</span><b>232,9 rb</b></li>
+<li><span>Non-followers</span><b>73,1%</b></li>
+<li><span>Profile visits</span><b>12 rb</b></li>
+<li><span>Klik tautan bio</span><b>1,3 rb</b></li>
+<li><span>Followers</span><b>12.435 (+7,1%)</b></li>
 </ul>
 </div>
-</div>
-<div class="kpis" style="margin-top:40px">
-<div class="kpi"><b>1,22M</b><span>Total views 90 hari (IG)</span></div>
-<div class="kpi"><b>73,1%</b><span>Non-follower reach — discovery kuat</span></div>
-<div class="kpi"><b>12rb+</b><span>Profile visits · 1,3rb bio taps</span></div>
-<div class="kpi"><b>8+ kota</b><span>Tasik · Cikampek · Kendal · Samarinda · Bontang · Makassar · Bandung</span></div>
+<div><div class="shot"><img src="assets/nama-kucing.jpg" data-full="assets/full-nama-kucing.jpg" alt="Top Instagram post" style="cursor:pointer"></div>
+<div class="caption"><div class="h">@posyancingholycatlabs</div><div class="s">140K Views · Konten Teratas</div></div></div>
+<div><div class="shot"><img src="assets/gen-alpha-ig.jpg" alt="Instagram Reels grid" style="cursor:pointer"></div>
+<div class="caption"><div class="h">12.435 Followers</div><div class="s">+810 Net — 90 Hari</div></div></div>
 </div>
 </section>
 
-<section>
-<div class="split50">
-<h2 class="h-display">first<br>project</h2>
-<p><strong style="color:var(--ink)">Viral &amp; community engagement.</strong> Konten daftar nama kucing yang wajib ikut PosyanCing mengubah penonton menjadi peserta: personalisasi memicu komentar, tag, dan shares masif. Dipadukan engagement bait foto dan format meme chat dokter untuk awareness vaksin rabies gratis.</p>
-</div>
-<div class="filters">
-<button class="active" data-filter="all">Semua Konten</button>
-<button data-filter="viral">Viral &amp; Engagement</button>
-<button data-filter="video">Reels / TikTok</button>
-<button data-filter="event">Promo Event</button>
-</div>
-<div class="cards" id="cards1"></div>
+<!-- INSTAGRAM -->
+<section id="instagram">
+<div class="sec-head"><div><div class="eyebrow">Portfolio — Instagram</div><h2 style="margin-top:10px">Konten terbaik<br>di Instagram</h2></div><span class="tag">@posyancingholycatlabs</span></div>
+<p style="max-width:680px;margin:-18px 0 30px">Di Instagram, kekuatan saya adalah <strong style="color:var(--ink)">carousel pengumuman &amp; engagement</strong>: copywriting lokal per kota, list personalisasi nama kucing, dan kolaborasi dengan petshop partner — format yang menghasilkan shares terbanyak.</p>
+<div class="cards" id="igCards"></div>
 </section>
 
+<!-- TIKTOK -->
+<section id="tiktok" style="background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<div class="wrap" style="padding:0">
+<div class="sec-head"><div><div class="eyebrow">Portfolio — TikTok</div><h2 style="margin-top:10px">Konten terbaik<br>di TikTok</h2></div><span class="tag">PosyanCing · TikTok</span></div>
+<p style="max-width:680px;margin:-18px 0 30px">Di TikTok, konten terbaik adalah <strong style="color:var(--ink)">video dokumentasi &amp; trend-jacking</strong>: POV lapangan, recap tour, dan hook meme yang membuat event terasa hidup — bukan seperti iklan.</p>
+<div class="cards" id="ttCards"></div>
+<div class="platform-note">
+<div class="note"><div class="eyebrow">Instagram — untuk apa?</div><h3>Carousel &amp; pengumuman kota</h3><p>Feed/carousel menyumbang <strong style="color:var(--ink)">49,0%</strong> interaksi dan 60,5% views. Kekuatannya: informasi event yang lengkap (tanggal, lokasi, QR pendaftaran), personalisasi nama kucing, dan collab post dengan petshop lokal. Hasilnya: 326–5.971 shares per konten dan konversi ke pendaftaran.</p></div>
+<div class="note"><div class="eyebrow">TikTok — untuk apa?</div><h3>Video dokumentasi &amp; discovery</h3><p>Reels/TikTok menyumbang <strong style="color:var(--ink)">48,4%</strong> interaksi dan menjangkau non-followers paling luas. Kekuatannya: POV registrasi, recap tour 2 bulan, dan hook trend (Gen Alpha, meme kelas) yang mengundang penonton baru untuk datang ke event berikutnya.</p></div>
+</div>
+</div>
+</section>
+
+<!-- CITIES -->
 <section>
-<div class="split45">
+<div class="sec-head"><div><div class="eyebrow">One Project — Many Cities</div><h2 style="margin-top:10px">PosyanCing,<br>keliling Indonesia</h2></div><span class="tag">Roadshow</span></div>
+<p style="max-width:680px;margin:-18px 0 36px">Satu project, satu sistem konten — diadaptasi per kota bersama partner petshop lokal. Ini enam kota dengan performa teratas:</p>
+<div class="cities">
+<div class="city"><div class="n">151,8K</div><h3>Tasikmalaya</h3><p>IG 106K + TikTok 45,8K views · +42 follows dari satu kota.</p></div>
+<div class="city"><div class="n">94K</div><h3>Cikampek</h3><p>Konten goes-to &amp; jadwal vaksin rabies gratis.</p></div>
+<div class="city"><div class="n">82K</div><h3>Samarinda</h3><p>977 likes · 622 shares · +80 follows — tertinggi per konten.</p></div>
+<div class="city"><div class="n">82K</div><h3>Kendal</h3><p>30K viewers · 629 shares dari konten pengumuman kota.</p></div>
+<div class="city"><div class="n">82K</div><h3>Bontang</h3><p>743 likes · konten vaksin gratis anabulmu.</p></div>
+<div class="city"><div class="n">47K+</div><h3>Makassar &amp; Bandung</h3><p>Collab post dengan Mantul Petshop &amp; Bogalakon Petshop.</p></div>
+</div>
+</section>
+
+<!-- DATA -->
+<section id="data">
+<div class="sec-head"><div><div class="eyebrow">Audience Insight</div><h2 style="margin-top:10px">Keputusan konten<br>berbasis data</h2></div><span class="tag">90 Hari Terakhir</span></div>
+<div class="about-grid">
 <div>
-<h2 class="h-display">second<br>project</h2>
-<p><strong style="color:var(--ink)">Multi-city activation &amp; data.</strong> Satu sistem konten diadaptasi per kota bersama partner lokal — dari poster Tasikmalaya (151,8K gabungan) sampai teaser jadwal Jan 2027. Audiens dibaca dari data: 84,9% wanita, dominan 25–34 tahun, paling aktif Minggu 18.00 WIB.</p>
-<div style="margin-top:26px">
+<p>Audiens PosyanCing: <strong style="color:var(--ink)">84,9% wanita</strong>, didominasi usia <strong style="color:var(--ink)">25–34 tahun (45,4%)</strong> dan 18–24 tahun (19,8%) — pawrents muda yang aktif <strong style="color:var(--ink)">Minggu pukul 18.00 WIB</strong>, momen ideal untuk konten persiapan event akhir pekan.</p>
+<div class="bars">
 <div class="bar-row"><span>Wanita</span><div class="track"><div class="fill" style="width:84.9%"></div></div><span>84,9%</span></div>
 <div class="bar-row"><span>Usia 25–34</span><div class="track"><div class="fill rust" style="width:45.4%"></div></div><span>45,4%</span></div>
 <div class="bar-row"><span>Usia 18–24</span><div class="track"><div class="fill rust" style="width:19.8%"></div></div><span>19,8%</span></div>
 <div class="bar-row"><span>Indonesia</span><div class="track"><div class="fill" style="width:99.7%"></div></div><span>99,7%</span></div>
 </div>
 </div>
-<div class="photo photo-tall"><img src="assets/full-dashboard.jpg" alt="Instagram dashboard analytics" style="object-position:top"></div>
+<div class="shot"><img src="assets/full-dashboard.jpg" alt="Instagram professional dashboard" style="aspect-ratio:3/3.4;object-position:top;cursor:pointer"></div>
 </div>
 </section>
 
+<!-- TOOLS -->
+<section>
+<div class="sec-head"><div><div class="eyebrow">Tools &amp; Devices</div><h2 style="margin-top:10px">Tools &amp; devices</h2></div><span class="tag">Workflow</span></div>
+<div class="tools">
+<div class="tool"><div class="ic">✦</div><b>Content Creating</b><p>Smartphone photography &amp; videography untuk konten lapangan dan event.</p></div>
+<div class="tool"><div class="ic">▶</div><b>Content Editing</b><p>CapCut &amp; Canva — 60+ video pendek per bulan, poster &amp; carousel event.</p></div>
+<div class="tool"><div class="ic">▦</div><b>Content Planning</b><p>Content calendar, copywriting, dan planning per kota &amp; partner.</p></div>
+<div class="tool"><div class="ic">◍</div><b>Analytics</b><p>Meta Insights &amp; TikTok Analytics — evaluasi performa tiap konten.</p></div>
+</div>
+</section>
+
+<!-- CONTACT -->
 <section id="contact">
-<h2 class="h-display" style="text-transform:none;text-align:center">Contact me</h2>
+<div class="eyebrow" style="text-align:center">Contact</div>
+<h2 class="serif" style="text-align:center;font-size:clamp(42px,6vw,72px);margin:10px 0 36px">Contact me</h2>
 <div class="contact-card">
 <div class="citem"><div class="icon">☎</div><div><b>Phone Number</b><span><a href="tel:+6285951704235" style="color:inherit;text-decoration:none">0859-5170-4235</a></span></div></div>
 <div class="citem"><div class="icon">✉</div><div><b>Email</b><span><a href="mailto:Wandaannisaaa@gmail.com" style="color:inherit;text-decoration:none">Wandaannisaaa@gmail.com</a></span></div></div>
-<div class="citem"><div class="icon">◎</div><div><b>Website</b><span>Ganti dengan link portfolio / LinkedIn kamu</span></div></div>
+<div class="citem"><div class="icon">◎</div><div><b>Website</b><span><a href="https://wandaannisaaa-ss.github.io/portofolio-wanda/" style="color:inherit">wandaannisaaa-ss.github.io/portofolio-wanda</a></span></div></div>
 <div class="citem"><div class="icon">✈</div><div><b>Social Media</b><span>@wandaannisas</span></div></div>
 </div>
 </section>
 
+<div class="thanks">
+<div class="eyebrow">Thank You</div>
+<h2>thank you</h2>
+<p style="color:var(--muted);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:14px">Social Media &amp; Content Creator Portfolio · @wandaannisas</p>
+</div>
+
 </main>
-
-<div class="wrap">
-<div class="cover" style="padding-top:10px">
-<div class="cover-banner">
-<img src="assets/tour-2-bulan.jpg" alt="Thank you">
-<div class="cover-word"><div class="big h-display">thank you</div><div class="script">Wanda Annisa</div></div>
-</div>
-<div class="cover-sub"><div class="t">SOCIAL MEDIA &amp; CONTENT CREATOR PORTFOLIO</div><div style="margin-top:8px;font-weight:600">@wandaannisas</div></div>
-</div>
-</div>
-
-<footer><span>Creative Content | Social Media Strategy</span><span>Dec, 2026 →</span></footer>
+<footer><span>Wanda Annisa — Creative Content | Social Media Strategy</span><span>Dec, 2026 →</span></footer>
 <dialog id="lightbox"><img id="lightboxImg" alt="Bukti konten ukuran penuh"></dialog>
 
 <script>
-const data=[
-{cat:'viral',img:'assets/nama-kucing.jpg',full:'assets/full-nama-kucing.jpg',tags:['Viral','Carousel'],title:'“Nama Kucing Kamu Wajib ke PosyanCing!”',desc:'Daftar nama kucing yang dipersonalisasi memicu komentar, tag teman, dan shares masif.',m:[['140K','Views'],['6.322','Likes'],['~6K','Shares']]},
-{cat:'video',img:'assets/gen-alpha-ig.jpg',tags:['Reels','Trend'],title:'Gen Alpha: Roblox ❌ PosyanCing ✅',desc:'Hook fenomena Gen Alpha dikemas sebagai dokumentasi kegiatan anak & kucing di event.',m:[['45K','IG Views'],['35,9K','TikTok'],['80,9K','Gabungan']]},
-{cat:'event',img:'assets/makassar.jpg',tags:['Promo Event','Makassar'],title:'PosyanCing Goes to Makassar',desc:'Poster event kolaborasi Mantul Petshop dengan QR pendaftaran dan urgensi kuota 100 slot.',m:[['19,9K','Views'],['326','Shares'],['+70','Follows']]},
-{cat:'event',img:'assets/bandung.jpg',tags:['Collab Post','Bandung'],title:'PosyanCing Goes to Bandung',desc:'Konten collaborative dengan Bogalakon Petshop untuk menjangkau audiens partner lokal.',m:[['28,2K','Views'],['481','Likes'],['289','Shares']]},
-{cat:'viral',img:'assets/kucing-ngajak.jpg',tags:['Engagement Bait'],title:'“Kucingku Ngajak Berantem Kucingmu”',desc:'CTA balas pakai foto mengubah penonton menjadi pembuat konten dan menaikkan komentar.',m:[['5,2K','Views'],['238','Likes'],['108','Comments']]},
-{cat:'viral',img:'assets/chat-dokter.jpg',tags:['Meme','Carousel'],title:'Chat Dokter yang Berakhir Jadi Promo',desc:'Format percakapan WhatsApp yang familiar membuat pesan vaksin gratis mudah diingat.',m:[['13,2K','Views'],['Carousel','Format'],['Promo','Awareness']]},
-{cat:'video',img:'assets/registrasi.jpg',tags:['Dokumentasi','TikTok'],title:'POV: Registrasi PosyanCing',desc:'Dokumentasi antrean yang membuktikan event ramai tanpa terasa seperti iklan.',m:[['35K','TikTok Views'],['Event','Bukti Sosial'],['Real','Footage']]},
-{cat:'video',img:'assets/tour-2-bulan.jpg',tags:['Recap','TikTok'],title:'PosyanCing Tour dalam 2 Bulan',desc:'Recap perjalanan lintas kota yang membangun kepercayaan dan rasa penasaran kota berikutnya.',m:[['33K','TikTok Views'],['Multi-City','Roadshow'],['Recap','Series']]},
-{cat:'event',img:'assets/tasik-poster.jpg',tags:['Promo Event','Tasikmalaya'],title:'PosyanCing Goes to Tasik',desc:'Poster dengan lokasi, tanggal, kuota, dan benefit yang terbaca dalam hitungan detik.',m:[['45,8K','TikTok'],['106K','IG Views'],['151,8K','Gabungan']]},
-{cat:'video',img:'assets/jan2027-tiktok.jpg',tags:['Teaser','TikTok'],title:'Januari 2027 Ada PosyanCing di Mana?',desc:'Teaser jadwal yang menciptakan antisipasi audiens tentang kota mereka.',m:[['24,1K','TikTok'],['6,2K','IG Views'],['30,3K','Gabungan']]},
-{cat:'video',img:'assets/kucing-kabur.jpg',tags:['POV','Reels'],title:'POV: Kucing Minta Kabur dari PosyanCing',desc:'Angle lucu dari sudut pandang kucing yang mengubah dokumentasi event menjadi hiburan.',m:[['8.567','IG Views'],['POV','Hook'],['Pet','Content']]},
-{cat:'video',img:'assets/nengok.jpg',tags:['Curiosity Hook','Reels'],title:'“Apa yang Bikin Mereka Nengok?”',desc:'Pertanyaan terbuka di detik pertama membuat penonton berhenti dan menonton sampai akhir.',m:[['12,3K','IG Views'],['Curiosity','Hook'],['Street','Footage']]},
+const ig=[
+{rank:'Konten #1 — 180 hari',img:'assets/nama-kucing.jpg',full:'assets/full-nama-kucing.jpg',title:'“Nama Kucing Wajib ke PosyanCing!”',desc:'Carousel daftar nama kucing — personalisasi yang memicu tag & shares masif.',bar:'PosyanCing — Carousel Viral',m:[['140K','Views'],['6.322','Likes'],['879','Comments']]},
+{rank:'82K views',img:'assets/bandung.jpg',title:'PosyanCing Goes to Bandung',desc:'Collab carousel dengan Bogalakon Petshop — QR pendaftaran & kuota 100 slot.',bar:'PosyanCing — Bandung',m:[['28,2K','Views'],['481','Likes'],['289','Shares']]},
+{rank:'Mega event',img:'assets/makassar.jpg',title:'PosyanCing Goes to Makassar',desc:'Promo early bird vaksin gratis bersama Mantul Petshop Perintis.',bar:'PosyanCing — Makassar',m:[['19,9K','Views'],['326','Shares'],['+70','Follows']]},
+{rank:'45K IG Reels',img:'assets/gen-alpha-ig.jpg',title:'Gen Alpha: Roblox ❌ PosyanCing ✅',desc:'Reels pinned dengan hook trend yang menjangkau 33rb pemirsa unik.',bar:'PosyanCing — Reels',m:[['45K','Views'],['4,3 rb','Likes'],['555','Shares']]},
+{rank:'Engagement',img:'assets/kucing-ngajak.jpg',title:'“Kucingku Ngajak Berantem Kucingmu”',desc:'Engagement bait “balas pakai foto” — komentar tertinggi per views.',bar:'PosyanCing — Engagement',m:[['5,2K','Views'],['238','Likes'],['108','Comments']]},
+{rank:'Meme promo',img:'assets/chat-dokter.jpg',title:'Chat Dokter yang Jadi Promo',desc:'Format chat WhatsApp untuk awareness vaksin rabies gratis keliling kota.',bar:'PosyanCing — Carousel Meme',m:[['13,2K','Views'],['Carousel','Format'],['Vaksin','Gratis']]},
+{rank:'POV lucu',img:'assets/kucing-kabur.jpg',title:'POV: Kucing Minta Kabur',desc:'Angle POV kucing yang mengubah dokumentasi event menjadi hiburan.',bar:'PosyanCing — Reels POV',m:[['8.567','Views'],['POV','Hook'],['Pet Care','Niche']]},
+{rank:'Curiosity hook',img:'assets/nengok.jpg',title:'“Apa yang Bikin Mereka Nengok?”',desc:'Pertanyaan terbuka di detik pertama — penonton berhenti & menonton sampai akhir.',bar:'PosyanCing — Reels',m:[['12,3K','Views'],['Curiosity','Hook'],['Pinned','Reels']]},
 ];
-const wrap=document.getElementById('cards1');
-function render(f='all'){wrap.innerHTML=data.filter(x=>f==='all'||x.cat===f).map(x=>`<article class="card"><div class="thumb"><img loading="lazy" src="${x.img}" data-full="${x.full||x.img}" alt="${x.title}"></div><div class="card-body"><div class="badges">${x.tags.map(t=>`<span class="badge">${t}</span>`).join('')}</div><h3>${x.title}</h3><p>${x.desc}</p><div class="metrics">${x.m.map(m=>`<div><b>${m[0]}</b><span>${m[1]}</span></div>`).join('')}</div></div></article>`).join('');wrap.querySelectorAll('.card img').forEach(im=>im.onclick=()=>{document.getElementById('lightboxImg').src=im.dataset.full;document.getElementById('lightbox').showModal()})}
-render();
-document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');render(b.dataset.filter)});
-document.getElementById('lightbox').onclick=e=>{if(e.target.id==='lightbox')e.target.close()};
+const tt=[
+{rank:'45,8 rb views',img:'assets/tasik-poster.jpg',title:'PosyanCing Goes to Tasik',desc:'Poster event TikTok — lokasi & benefit terbaca dalam hitungan detik.',bar:'PosyanCing — Tasikmalaya',m:[['45,8K','Views'],['106K','IG Views'],['151,8K','Gabungan']]},
+{rank:'35,9 rb views',img:'assets/gen-alpha-tiktok.jpg',title:'Gen Alpha ke PosyanCing',desc:'Versi TikTok dari Reels pinned — dua platform, satu konten pemenang.',bar:'PosyanCing — TikTok',m:[['35,9K','Views'],['45K','IG Views'],['80,9K','Gabungan']]},
+{rank:'35 rb views',img:'assets/registrasi.jpg',title:'POV: Registrasi PosyanCing',desc:'Dokumentasi antrean & banner layanan gratis — bukti sosial yang nyata.',bar:'PosyanCing — Dokumentasi',m:[['35K','Views'],['Real','Footage'],['Event','Bukti Sosial']]},
+{rank:'33 rb views',img:'assets/tour-2-bulan.jpg',title:'Tour PosyanCing 2 Bulan',desc:'Recap roadshow lintas kota bersama tim — membangun kepercayaan audiens.',bar:'PosyanCing — Tour Recap',m:[['33K','Views'],['Multi-City','Roadshow'],['Team','Konten']]},
+{rank:'24,1 rb views',img:'assets/jan2027-tiktok.jpg',title:'Januari 2027 di Mana Saja?',desc:'Teaser jadwal tour yang memancing pertanyaan “kota saya kapan?”.',bar:'PosyanCing — Teaser Jadwal',m:[['24,1K','TikTok'],['6,2K','IG Views'],['30,3K','Gabungan']]},
+{rank:'16,5 rb views',img:'assets/meme-kelas.jpg',title:'Meme Kelas → Antusias Event',desc:'Trend-jacking meme viral lokal yang diarahkan ke antusiasme roadshow.',bar:'PosyanCing — Trend',m:[['16,5K','Views'],['Meme','Hook'],['Relatable','Konten']]},
+{rank:'14,3 rb views',img:'assets/gratis-konsultasi.jpg',title:'Gratis Vaksin & Konsultasi',desc:'Footage keramaian event — keramaian itu sendiri adalah kontennya.',bar:'PosyanCing — Event Day',m:[['14,3K','Views'],['Gratis','Layanan'],['Crowd','Footage']]},
+{rank:'3 rb views',img:'assets/tanpa-trending.jpg',title:'PosyanCing Without Trending Sound',desc:'Konten evergreen tanpa audio viral — tetap relevan kapan pun diputar.',bar:'PosyanCing — Evergreen',m:[['3.098','Views'],['Evergreen','Format'],['Tanpa','Tren Audio']]},
+];
+function card(x){return `<article class="card"><div class="thumb"><img loading="lazy" src="${x.img}" data-full="${x.full||x.img}" alt="${x.title}"></div><div class="bar">${x.bar}</div><div class="metrics"><div><span class="heart">♥</span> <b style="display:inline">${x.m[0][0]}</b><span>${x.m[0][1]}</span></div><div><b>${x.m[1][0]}</b><span>${x.m[1][1]}</span></div><div><b>${x.m[2][0]}</b><span>${x.m[2][1]}</span></div></div><div class="card-body"><span class="rank">${x.rank}</span><h3>${x.title}</h3><p>${x.desc}</p></div></article>`}
+document.getElementById('igCards').innerHTML=ig.map(card).join('');
+document.getElementById('ttCards').innerHTML=tt.map(card).join('');
+const lb=document.getElementById('lightbox'),lbi=document.getElementById('lightboxImg');
+document.querySelectorAll('img[data-full], .card img, .shot img').forEach(im=>{im.style.cursor='zoom-in';im.onclick=()=>{lbi.src=im.dataset.full||im.src;lb.showModal()}});
+lb.onclick=e=>{if(e.target.id==='lightbox')lb.close()};
 </script>
 </body></html>
