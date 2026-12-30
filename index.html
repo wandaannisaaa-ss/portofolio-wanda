@@ -102,6 +102,10 @@ footer{border-top:1px solid var(--line);padding:28px 44px;max-width:1240px;margi
 .thanks h2{font-size:clamp(52px,9vw,110px)}
 dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dialog::backdrop{background:rgba(20,18,15,.72)}dialog img{max-height:84vh}
 .hidden{display:none!important}
+/* cover & thank-you pakai foto pilihan Wanda (apa adanya) */
+.frame-photo{width:100%;display:block;border:0}
+.hero-photo{height:auto;overflow:hidden;background:var(--band)}
+.hero-photo img{width:100%;height:auto;object-fit:initial;object-position:initial;display:block;filter:none}
 @media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}.proof-grid,.hero-grid,.about-grid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.cities,.tools{grid-template-columns:1fr 1fr}.hero-photo{height:380px}}
 @media(max-width:600px){.wrap{padding:0 20px}.topbar-row{padding:14px 20px}.topbar nav{display:none}.cards,.cities,.tools,.platform-note,.contact-card,.edu{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}.bar-row{grid-template-columns:110px 1fr 52px}section{padding:60px 0}}
 </style></head>
@@ -124,7 +128,7 @@ dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dial
 <p style="max-width:520px">Saya adalah creative &amp; detail-oriented professional di bidang social media content creation, digital marketing, dan promotional campaign — dengan spesialisasi konten pet care untuk <strong style="color:var(--ink)">PosyanCing by Holycat Labs</strong>, roadshow posyandu kucing &amp; vaksin rabies gratis keliling Indonesia.</p>
 <p style="margin-top:18px"><a href="#instagram" style="color:var(--ink);font-weight:800">Lihat konten terbaik ↓</a> &nbsp;·&nbsp; <span style="color:var(--muted);font-weight:600">@wandaannisas</span></p>
 </div>
-<div class="hero-photo"><img src="assets/profile-creative.jpg" alt="Wanda Annisa — creative portrait"></div>
+<div class="hero-photo"><img src="assets/cover-portfolio.jpg" alt="Wanda Annisa — Portfolio cover"></div>
 </div>
 <div class="kpis">
 <div class="kpi"><b>1,22M+</b><span>Views Instagram — 90 hari</span></div>
@@ -256,9 +260,7 @@ dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dial
 </section>
 
 <div class="thanks">
-<div class="eyebrow">Thank You</div>
-<h2>thank you</h2>
-<p style="color:var(--muted);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin-top:14px">Social Media &amp; Content Creator Portfolio · @wandaannisas</p>
+<img class="frame-photo" src="assets/cover-thankyou.jpg" alt="Wanda Annisa — Thank you">
 </div>
 
 </main>
