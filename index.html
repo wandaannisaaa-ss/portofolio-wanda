@@ -26,7 +26,7 @@ section{padding:88px 0}
 .hero h1 em{font-style:italic;font-weight:500}
 .pipe{color:var(--muted);letter-spacing:.18em;font-size:13px;text-transform:uppercase;font-weight:700;margin:22px 0}
 .hero-photo{height:560px;overflow:hidden;background:#ddd}
-.hero-photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(35%) contrast(1.05)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);margin-top:52px}
 .kpi{padding:22px 18px;border-right:1px solid var(--line)}.kpi:last-child{border-right:0}
 .kpi b{font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:700;color:var(--ink);display:block;line-height:1}
@@ -34,6 +34,11 @@ section{padding:88px 0}
 /* about */
 .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
 .portrait{aspect-ratio:4/5;overflow:hidden;background:#ccc}.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.about-photos .photo{overflow:hidden}.about-photos img{width:100%;height:100%;object-fit:cover;display:block}
+.work-strip{display:grid;grid-template-columns:1.35fr .85fr;gap:18px;margin-top:42px}
+.work-strip .photo{overflow:hidden}.work-strip img{width:100%;height:100%;object-fit:cover;display:block}
+.work-strip .wide{aspect-ratio:16/9}.work-strip .tall{aspect-ratio:4/4.65}
 .focus{list-style:none;padding:0;margin:16px 0}
 .focus li{padding:8px 0;border-bottom:1px solid var(--line);font-weight:600;color:var(--ink)}
 .focus li:before{content:"—  "}
@@ -120,7 +125,7 @@ dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dial
 <p style="max-width:520px">Saya adalah creative &amp; detail-oriented professional di bidang social media content creation, digital marketing, dan promotional campaign — dengan spesialisasi konten pet care untuk <strong style="color:var(--ink)">PosyanCing by Holycat Labs</strong>, roadshow posyandu kucing &amp; vaksin rabies gratis keliling Indonesia.</p>
 <p style="margin-top:18px"><a href="#instagram" style="color:var(--ink);font-weight:800">Lihat konten terbaik ↓</a> &nbsp;·&nbsp; <span style="color:var(--muted);font-weight:600">@wandaannisas</span></p>
 </div>
-<div class="hero-photo"><img src="assets/gen-alpha-ig.jpg" alt="Wanda at PosyanCing event"></div>
+<div class="hero-photo"><img src="assets/profile-creative.jpg" alt="Wanda Annisa — creative portrait"></div>
 </div>
 <div class="kpis">
 <div class="kpi"><b>1,22M+</b><span>Views Instagram — 90 hari</span></div>
@@ -134,7 +139,7 @@ dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dial
 <section id="about">
 <div class="sec-head"><div><div class="eyebrow">About Me</div><h2 style="margin-top:10px">Hello, I'm<br>Wanda Annisa</h2></div><span class="tag">Content Creator</span></div>
 <div class="about-grid">
-<div class="portrait"><img src="assets/tour-2-bulan.jpg" alt="Wanda with PosyanCing team"></div>
+<div class="about-photos"><div class="portrait"><img src="assets/profile-wisuda.jpg" alt="Wanda Annisa graduation portrait"></div><div class="photo tall"><img src="assets/event-work.jpg" alt="Wanda working at a PosyanCing event"></div></div>
 <div>
 <p>I am a creative and detail-oriented professional with experience in social media content creation, digital marketing, customer engagement, and promotional campaign development.</p>
 <p>Saat ini saya memproduksi <strong style="color:var(--ink)">60+ video pendek per bulan</strong> untuk brand pet care Holycat Labs, mendorong 14,1 rb kunjungan profil dan 1.931 klik tautan bio dalam 3 bulan (konversi 13,7%).</p>
@@ -154,6 +159,7 @@ dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dial
 <div><div class="eyebrow" style="margin-bottom:8px">Education</div><b>Universitas Muhammadiyah Bandung</b> <span class="yr">(2020 – 2024)</span><p>Bachelor's Degree in Public Administration — GPA 3.61/4.00. Fokus: organizational management, communication, research.</p></div>
 <div><div class="eyebrow" style="margin-bottom:8px">&nbsp;</div><b>SMK Negeri 14 Bandung</b> <span class="yr">(2018 – 2020)</span><p>Multimedia — fondasi graphic design, video editing, dan visual communication.</p></div>
 </div>
+<div class="work-strip"><div class="photo wide"><img src="assets/event-team.jpg" alt="PosyanCing team and community at an outdoor event"></div><div class="photo tall"><img src="assets/event-collage.jpg" alt="Wanda assisting attendees at PosyanCing events"></div></div>
 </section>
 
 <!-- SOCIAL PROOF -->
@@ -281,8 +287,6 @@ const tt=[
 {rank:'33 rb views',img:'assets/tour-2-bulan.jpg',title:'Tour PosyanCing 2 Bulan',desc:'Recap roadshow lintas kota bersama tim — membangun kepercayaan audiens.',bar:'PosyanCing — Tour Recap',m:[['33K','Views'],['Multi-City','Roadshow'],['Team','Konten']]},
 {rank:'24,1 rb views',img:'assets/jan2027-tiktok.jpg',title:'Januari 2027 di Mana Saja?',desc:'Teaser jadwal tour yang memancing pertanyaan “kota saya kapan?”.',bar:'PosyanCing — Teaser Jadwal',m:[['24,1K','TikTok'],['6,2K','IG Views'],['30,3K','Gabungan']]},
 {rank:'16,5 rb views',img:'assets/meme-kelas.jpg',title:'Meme Kelas → Antusias Event',desc:'Trend-jacking meme viral lokal yang diarahkan ke antusiasme roadshow.',bar:'PosyanCing — Trend',m:[['16,5K','Views'],['Meme','Hook'],['Relatable','Konten']]},
-{rank:'14,3 rb views',img:'assets/gratis-konsultasi.jpg',title:'Gratis Vaksin & Konsultasi',desc:'Footage keramaian event — keramaian itu sendiri adalah kontennya.',bar:'PosyanCing — Event Day',m:[['14,3K','Views'],['Gratis','Layanan'],['Crowd','Footage']]},
-{rank:'3 rb views',img:'assets/tanpa-trending.jpg',title:'PosyanCing Without Trending Sound',desc:'Konten evergreen tanpa audio viral — tetap relevan kapan pun diputar.',bar:'PosyanCing — Evergreen',m:[['3.098','Views'],['Evergreen','Format'],['Tanpa','Tren Audio']]},
 ];
 function card(x){return `<article class="card"><div class="thumb"><img loading="lazy" src="${x.img}" data-full="${x.full||x.img}" alt="${x.title}"></div><div class="bar">${x.bar}</div><div class="metrics"><div><span class="heart">♥</span> <b style="display:inline">${x.m[0][0]}</b><span>${x.m[0][1]}</span></div><div><b>${x.m[1][0]}</b><span>${x.m[1][1]}</span></div><div><b>${x.m[2][0]}</b><span>${x.m[2][1]}</span></div></div><div class="card-body"><span class="rank">${x.rank}</span><h3>${x.title}</h3><p>${x.desc}</p></div></article>`}
 document.getElementById('igCards').innerHTML=ig.map(card).join('');
