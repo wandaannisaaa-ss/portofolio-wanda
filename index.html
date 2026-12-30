@@ -198,7 +198,7 @@ dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dial
 <p style="max-width:680px;margin:-18px 0 30px">Di TikTok, konten terbaik adalah <strong style="color:var(--ink)">video dokumentasi &amp; trend-jacking</strong>: POV lapangan, recap tour, dan hook meme yang membuat event terasa hidup — bukan seperti iklan.</p>
 <div class="cards" id="ttCards"></div>
 <div class="platform-note">
-<div class="note"><div class="eyebrow">Instagram — untuk apa?</div><h3>Carousel &amp; pengumuman kota</h3><p>Feed/carousel menyumbang <strong style="color:var(--ink)">49,0%</strong> interaksi dan 60,5% views. Kekuatannya: informasi event yang lengkap (tanggal, lokasi, QR pendaftaran), personalisasi nama kucing, dan collab post dengan petshop lokal. Hasilnya: 326–5.971 shares per konten dan konversi ke pendaftaran.</p></div>
+<div class="note"><div class="eyebrow">Instagram — untuk apa?</div><h3>Carousel &amp; pengumuman kota</h3><p>Feed/carousel menyumbang <strong style="color:var(--ink)">49,0%</strong> interaksi dan 60,5% views. Kekuatannya: informasi event yang lengkap (tanggal, lokasi, QR pendaftaran), personalisasi nama kucing, dan collab post dengan petshop lokal. Hasilnya: ratusan hingga ribuan shares per konten dan konversi ke pendaftaran.</p></div>
 <div class="note"><div class="eyebrow">TikTok — untuk apa?</div><h3>Video dokumentasi &amp; discovery</h3><p>Reels/TikTok menyumbang <strong style="color:var(--ink)">48,4%</strong> interaksi dan menjangkau non-followers paling luas. Kekuatannya: POV registrasi, recap tour 2 bulan, dan hook trend (Gen Alpha, meme kelas) yang mengundang penonton baru untuk datang ke event berikutnya.</p></div>
 </div>
 </div>
@@ -272,9 +272,8 @@ dialog{border:0;max-width:92vw;max-height:92vh;padding:10px;background:#fff}dial
 const ig=[
 {rank:'Konten #1 — 180 hari',img:'assets/nama-kucing.jpg',full:'assets/full-nama-kucing.jpg',title:'“Nama Kucing Wajib ke PosyanCing!”',desc:'Carousel daftar nama kucing — personalisasi yang memicu tag & shares masif.',bar:'PosyanCing — Carousel Viral',m:[['140K','Views'],['6.322','Likes'],['879','Comments']]},
 {rank:'82K views',img:'assets/bandung.jpg',title:'PosyanCing Goes to Bandung',desc:'Collab carousel dengan Bogalakon Petshop — QR pendaftaran & kuota 100 slot.',bar:'PosyanCing — Bandung',m:[['28,2K','Views'],['481','Likes'],['289','Shares']]},
-{rank:'Mega event',img:'assets/makassar.jpg',title:'PosyanCing Goes to Makassar',desc:'Promo early bird vaksin gratis bersama Mantul Petshop Perintis.',bar:'PosyanCing — Makassar',m:[['19,9K','Views'],['326','Shares'],['+70','Follows']]},
 {rank:'45K IG Reels',img:'assets/gen-alpha-ig.jpg',title:'Gen Alpha: Roblox ❌ PosyanCing ✅',desc:'Reels pinned dengan hook trend yang menjangkau 33rb pemirsa unik.',bar:'PosyanCing — Reels',m:[['45K','Views'],['4,3 rb','Likes'],['555','Shares']]},
-{rank:'Engagement',img:'assets/kucing-ngajak.jpg',title:'“Kucingku Ngajak Berantem Kucingmu”',desc:'Engagement bait “balas pakai foto” — komentar tertinggi per views.',bar:'PosyanCing — Engagement',m:[['5,2K','Views'],['238','Likes'],['108','Comments']]},
+{rank:'12,3 rb views',img:'assets/nengok.jpg',title:'“Apa yang Bikin Mereka Nengok?”',desc:'Reels curiosity hook — pertanyaan di detik pertama membuat penonton berhenti menonton.',bar:'PosyanCing — Reels',m:[['12,3K','Views'],['Curiosity','Hook'],['Pinned','Reels']]},
 ];
 const tt=[
 {rank:'45,8 rb views',img:'assets/tasik-poster.jpg',title:'PosyanCing Goes to Tasik',desc:'Poster event TikTok — lokasi & benefit terbaca dalam hitungan detik.',bar:'PosyanCing — Tasikmalaya',m:[['45,8K','Views'],['106K','IG Views'],['151,8K','Gabungan']]},
@@ -282,6 +281,7 @@ const tt=[
 {rank:'35 rb views',img:'assets/registrasi.jpg',title:'POV: Registrasi PosyanCing',desc:'Dokumentasi antrean & banner layanan gratis — bukti sosial yang nyata.',bar:'PosyanCing — Dokumentasi',m:[['35K','Views'],['Real','Footage'],['Event','Bukti Sosial']]},
 {rank:'33 rb views',img:'assets/tour-2-bulan.jpg',title:'Tour PosyanCing 2 Bulan',desc:'Recap roadshow lintas kota bersama tim — membangun kepercayaan audiens.',bar:'PosyanCing — Tour Recap',m:[['33K','Views'],['Multi-City','Roadshow'],['Team','Konten']]},
 {rank:'24,1 rb views',img:'assets/jan2027-tiktok.jpg',title:'Januari 2027 di Mana Saja?',desc:'Teaser jadwal tour yang memancing pertanyaan “kota saya kapan?”.',bar:'PosyanCing — Teaser Jadwal',m:[['24,1K','TikTok'],['6,2K','IG Views'],['30,3K','Gabungan']]},
+{rank:'16,5 rb views',img:'assets/meme-kelas.jpg',title:'Meme Kelas → Antusias Event',desc:'Trend-jacking meme viral lokal yang diarahkan ke antusiasme roadshow.',bar:'PosyanCing — Trend',m:[['16,5K','Views'],['Meme','Hook'],['Relatable','Konten']]},
 ];
 function card(x){return `<article class="card"><div class="thumb"><img loading="lazy" src="${x.img}" data-full="${x.full||x.img}" alt="${x.title}"></div><div class="bar">${x.bar}</div><div class="metrics"><div><span class="heart">♥</span> <b style="display:inline">${x.m[0][0]}</b><span>${x.m[0][1]}</span></div><div><b>${x.m[1][0]}</b><span>${x.m[1][1]}</span></div><div><b>${x.m[2][0]}</b><span>${x.m[2][1]}</span></div></div><div class="card-body"><span class="rank">${x.rank}</span><h3>${x.title}</h3><p>${x.desc}</p></div></article>`}
 document.getElementById('igCards').innerHTML=ig.map(card).join('');
