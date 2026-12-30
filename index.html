@@ -276,9 +276,6 @@ const ig=[
 {rank:'Mega event',img:'assets/makassar.jpg',title:'PosyanCing Goes to Makassar',desc:'Promo early bird vaksin gratis bersama Mantul Petshop Perintis.',bar:'PosyanCing — Makassar',m:[['19,9K','Views'],['326','Shares'],['+70','Follows']]},
 {rank:'45K IG Reels',img:'assets/gen-alpha-ig.jpg',title:'Gen Alpha: Roblox ❌ PosyanCing ✅',desc:'Reels pinned dengan hook trend yang menjangkau 33rb pemirsa unik.',bar:'PosyanCing — Reels',m:[['45K','Views'],['4,3 rb','Likes'],['555','Shares']]},
 {rank:'Engagement',img:'assets/kucing-ngajak.jpg',title:'“Kucingku Ngajak Berantem Kucingmu”',desc:'Engagement bait “balas pakai foto” — komentar tertinggi per views.',bar:'PosyanCing — Engagement',m:[['5,2K','Views'],['238','Likes'],['108','Comments']]},
-{rank:'Meme promo',img:'assets/chat-dokter.jpg',title:'Chat Dokter yang Jadi Promo',desc:'Format chat WhatsApp untuk awareness vaksin rabies gratis keliling kota.',bar:'PosyanCing — Carousel Meme',m:[['13,2K','Views'],['Carousel','Format'],['Vaksin','Gratis']]},
-{rank:'POV lucu',img:'assets/kucing-kabur.jpg',title:'POV: Kucing Minta Kabur',desc:'Angle POV kucing yang mengubah dokumentasi event menjadi hiburan.',bar:'PosyanCing — Reels POV',m:[['8.567','Views'],['POV','Hook'],['Pet Care','Niche']]},
-{rank:'Curiosity hook',img:'assets/nengok.jpg',title:'“Apa yang Bikin Mereka Nengok?”',desc:'Pertanyaan terbuka di detik pertama — penonton berhenti & menonton sampai akhir.',bar:'PosyanCing — Reels',m:[['12,3K','Views'],['Curiosity','Hook'],['Pinned','Reels']]},
 ];
 const tt=[
 {rank:'45,8 rb views',img:'assets/tasik-poster.jpg',title:'PosyanCing Goes to Tasik',desc:'Poster event TikTok — lokasi & benefit terbaca dalam hitungan detik.',bar:'PosyanCing — Tasikmalaya',m:[['45,8K','Views'],['106K','IG Views'],['151,8K','Gabungan']]},
@@ -286,7 +283,6 @@ const tt=[
 {rank:'35 rb views',img:'assets/registrasi.jpg',title:'POV: Registrasi PosyanCing',desc:'Dokumentasi antrean & banner layanan gratis — bukti sosial yang nyata.',bar:'PosyanCing — Dokumentasi',m:[['35K','Views'],['Real','Footage'],['Event','Bukti Sosial']]},
 {rank:'33 rb views',img:'assets/tour-2-bulan.jpg',title:'Tour PosyanCing 2 Bulan',desc:'Recap roadshow lintas kota bersama tim — membangun kepercayaan audiens.',bar:'PosyanCing — Tour Recap',m:[['33K','Views'],['Multi-City','Roadshow'],['Team','Konten']]},
 {rank:'24,1 rb views',img:'assets/jan2027-tiktok.jpg',title:'Januari 2027 di Mana Saja?',desc:'Teaser jadwal tour yang memancing pertanyaan “kota saya kapan?”.',bar:'PosyanCing — Teaser Jadwal',m:[['24,1K','TikTok'],['6,2K','IG Views'],['30,3K','Gabungan']]},
-{rank:'16,5 rb views',img:'assets/meme-kelas.jpg',title:'Meme Kelas → Antusias Event',desc:'Trend-jacking meme viral lokal yang diarahkan ke antusiasme roadshow.',bar:'PosyanCing — Trend',m:[['16,5K','Views'],['Meme','Hook'],['Relatable','Konten']]},
 ];
 function card(x){return `<article class="card"><div class="thumb"><img loading="lazy" src="${x.img}" data-full="${x.full||x.img}" alt="${x.title}"></div><div class="bar">${x.bar}</div><div class="metrics"><div><span class="heart">♥</span> <b style="display:inline">${x.m[0][0]}</b><span>${x.m[0][1]}</span></div><div><b>${x.m[1][0]}</b><span>${x.m[1][1]}</span></div><div><b>${x.m[2][0]}</b><span>${x.m[2][1]}</span></div></div><div class="card-body"><span class="rank">${x.rank}</span><h3>${x.title}</h3><p>${x.desc}</p></div></article>`}
 document.getElementById('igCards').innerHTML=ig.map(card).join('');
